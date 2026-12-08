@@ -1,0 +1,15 @@
+CP3056 - Cloud Computing Technologies
+
+Experiment 1: Experiment with Public SaaS
+
+Platform: GitHub
+
+Purpose:
+To explore GitHub as a cloud-based
+Software as a Service platform.
+
+Activities:
+1. Repository creation
+2. File management
+3. Version control
+4. Collaboration
